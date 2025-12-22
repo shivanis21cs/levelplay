@@ -1,0 +1,54 @@
+name: original
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  audioplayers: ^6.0.0   # ✅ MOVED HERE
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/images/biglogo.png
+    - assets/images/player.png
+    - assets/images/coach.png
+    - assets/sounds/button_click.mp3
+    - assets/images/home.png
+    - assets/images/learn.png
+    - assets/images/notify.png
+    - assets/images/pastsession.png
+    - assets/images/newsession.png
+    - assets/images/background.png
+    - assets/images/face.png
+    - assets/images/box.png
+    - assets/images/box1.png
+    - assets/images/learnbg.png
+    - assets/images/learnframe.png
+    - assets/images/learn1.png
+    - assets/images/learnai.png
+    - assets/images/learnvideo.png
+    - assets/images/pastframe.png
+    - assets/images/home1.png
+    - assets/images/sessionbox.png
+    - assets/images/sessionline.png
+  fonts:
+    - family: Aleo
+      fonts:
+        - asset: assets/fonts/Aleo/Aleo-VariableFont_wght.ttf
+          weight: 700
