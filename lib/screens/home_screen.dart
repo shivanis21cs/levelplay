@@ -9,7 +9,7 @@ class HomeScreen extends StatelessWidget {
     final w = MediaQuery.of(context).size.width;
     final h = MediaQuery.of(context).size.height;
 
-    const baseWidth = 375.0;
+    const baseWidth = 374.0;
     const baseHeight = 812.0;
 
     return Scaffold(
